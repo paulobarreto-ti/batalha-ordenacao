@@ -1,0 +1,82 @@
+Algoritmo,Cenario,Tamanho_N,Tempo_Medio_ns,Tempo_Medio_ms,Comparacoes_Medias,Trocas_Medias
+Bubble Sort,Aleatorio,100,152975,0.1530,4697,2251
+Insertion Sort,Aleatorio,100,50500,0.0505,2346,2251
+Selection Sort,Aleatorio,100,85750,0.0858,4950,93
+Merge Sort,Aleatorio,100,77400,0.0774,538,672
+Quick Sort,Aleatorio,100,49275,0.0493,686,316
+Bubble Sort,Aleatorio,1000,1266475,1.2665,499122,249040
+Insertion Sort,Aleatorio,1000,476175,0.4762,250032,249040
+Selection Sort,Aleatorio,1000,831525,0.8315,499500,993
+Merge Sort,Aleatorio,1000,99475,0.0995,8731,9976
+Quick Sort,Aleatorio,1000,74550,0.0746,10852,5841
+Bubble Sort,Aleatorio,5000,14313900,14.3139,12493495,6255434
+Insertion Sort,Aleatorio,5000,3515800,3.5158,6260425,6255434
+Selection Sort,Aleatorio,5000,7209475,7.2095,12497500,4994
+Merge Sort,Aleatorio,5000,464975,0.4650,55120,61808
+Quick Sort,Aleatorio,5000,225200,0.2252,75252,38215
+Bubble Sort,Aleatorio,10000,58515450,58.5155,49989329,24978015
+Insertion Sort,Aleatorio,10000,12538800,12.5388,24988006,24978015
+Selection Sort,Aleatorio,10000,27899525,27.8995,49995000,9986
+Merge Sort,Aleatorio,10000,903400,0.9034,120257,133616
+Quick Sort,Aleatorio,10000,492825,0.4928,146350,74691
+Bubble Sort,Aleatorio,50000,2811622800,2811.6228,1249840060,624893839
+Insertion Sort,Aleatorio,50000,308405400,308.4054,624943826,624893839
+Selection Sort,Aleatorio,50000,671338425,671.3384,1249975000,49987
+Merge Sort,Aleatorio,50000,5136050,5.1361,718166,784464
+Quick Sort,Aleatorio,50000,2960375,2.9604,966816,491236
+Merge Sort,Aleatorio,100000,10338100,10.3381,1536570,1668928
+Quick Sort,Aleatorio,100000,5790200,5.7902,1928148,953762
+Bubble Sort,Ordenado,100,100,0.0001,99,0
+Insertion Sort,Ordenado,100,100,0.0001,99,0
+Selection Sort,Ordenado,100,3475,0.0035,4950,0
+Merge Sort,Ordenado,100,2650,0.0027,356,672
+Quick Sort,Ordenado,100,725,0.0007,480,126
+Bubble Sort,Ordenado,1000,775,0.0008,999,0
+Insertion Sort,Ordenado,1000,750,0.0008,999,0
+Selection Sort,Ordenado,1000,281775,0.2818,499500,0
+Merge Sort,Ordenado,1000,27950,0.0280,5044,9976
+Quick Sort,Ordenado,1000,7575,0.0076,7987,1022
+Bubble Sort,Ordenado,5000,3825,0.0038,4999,0
+Insertion Sort,Ordenado,5000,3725,0.0037,4999,0
+Selection Sort,Ordenado,5000,6960175,6.9602,12497500,0
+Merge Sort,Ordenado,5000,161850,0.1619,32004,61808
+Quick Sort,Ordenado,5000,40000,0.0400,51822,5904
+Bubble Sort,Ordenado,10000,7650,0.0077,9999,0
+Insertion Sort,Ordenado,10000,10750,0.0108,9999,0
+Selection Sort,Ordenado,10000,27703550,27.7036,49995000,0
+Merge Sort,Ordenado,10000,438575,0.4386,69008,133616
+Quick Sort,Ordenado,10000,82725,0.0827,113631,11808
+Bubble Sort,Ordenado,50000,37450,0.0375,49999,0
+Insertion Sort,Ordenado,50000,36375,0.0364,49999,0
+Selection Sort,Ordenado,50000,671143175,671.1432,1249975000,0
+Merge Sort,Ordenado,50000,2416875,2.4169,401952,784464
+Quick Sort,Ordenado,50000,493850,0.4939,684481,65534
+Merge Sort,Ordenado,100000,6044575,6.0446,853904,1668928
+Quick Sort,Ordenado,100000,1088675,1.0887,1468946,131070
+Bubble Sort,Inversamente Ordenado,100,95925,0.0959,4950,4950
+Insertion Sort,Inversamente Ordenado,100,3400,0.0034,4950,4950
+Selection Sort,Inversamente Ordenado,100,4775,0.0048,4950,50
+Merge Sort,Inversamente Ordenado,100,3075,0.0031,316,672
+Quick Sort,Inversamente Ordenado,100,950,0.0010,514,302
+Bubble Sort,Inversamente Ordenado,1000,690275,0.6903,499500,499500
+Insertion Sort,Inversamente Ordenado,1000,271825,0.2718,499500,499500
+Selection Sort,Inversamente Ordenado,1000,289550,0.2896,499500,500
+Merge Sort,Inversamente Ordenado,1000,44600,0.0446,4932,9976
+Quick Sort,Inversamente Ordenado,1000,10550,0.0106,8406,4724
+Bubble Sort,Inversamente Ordenado,5000,13746400,13.7464,12497500,12497500
+Insertion Sort,Inversamente Ordenado,5000,6106725,6.1067,12497500,12497500
+Selection Sort,Inversamente Ordenado,5000,6870800,6.8708,12497500,2500
+Merge Sort,Inversamente Ordenado,5000,262400,0.2624,29804,61808
+Quick Sort,Inversamente Ordenado,5000,99175,0.0992,53682,29266
+Bubble Sort,Inversamente Ordenado,10000,53250750,53.2508,49995000,49995000
+Insertion Sort,Inversamente Ordenado,10000,23980275,23.9803,49995000,49995000
+Selection Sort,Inversamente Ordenado,10000,27159475,27.1595,49995000,5000
+Merge Sort,Inversamente Ordenado,10000,493250,0.4933,64608,133616
+Quick Sort,Inversamente Ordenado,10000,117400,0.1174,117534,63490
+Bubble Sort,Inversamente Ordenado,50000,1327345175,1327.3452,1249975000,1249975000
+Insertion Sort,Inversamente Ordenado,50000,617462150,617.4622,1249975000,1249975000
+Selection Sort,Inversamente Ordenado,50000,672311225,672.3112,1249975000,25000
+Merge Sort,Inversamente Ordenado,50000,2390825,2.3908,382512,784464
+Quick Sort,Inversamente Ordenado,50000,720225,0.7202,706118,373106
+Merge Sort,Inversamente Ordenado,100000,4011025,4.0110,815024,1668928
+Quick Sort,Inversamente Ordenado,100000,1525700,1.5257,1513481,795726
